@@ -1,0 +1,2 @@
+/emsdk/upstream/emscripten/emar qc liblib-ui.a CMakeFiles/lib-ui.dir/screens/main_gen.c.o CMakeFiles/lib-ui.dir/clock_gen.c.o CMakeFiles/lib-ui.dir/ui.c.o CMakeFiles/lib-ui.dir/clock.c.o CMakeFiles/lib-ui.dir/fonts/inter_16_data.c.o CMakeFiles/lib-ui.dir/fonts/inter_32_data.c.o CMakeFiles/lib-ui.dir/fonts/inter_64_data.c.o CMakeFiles/lib-ui.dir/images/schedule_data.c.o
+/emsdk/upstream/emscripten/emranlib liblib-ui.a

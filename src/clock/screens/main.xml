@@ -1,0 +1,38 @@
+<screen>
+
+
+    <styles>
+        <style name="style_cont" text_font="inter_64" text_color="0x000000"/>
+        <style name="style_dark" bg_color="0x000000" text_color="0xffffff" />
+        <style name="style_btn" width="content" height="content" text_font="inter_16" />
+        <style name="style_pressed" bg_color="0xffffff" bg_opa="127" />
+    </styles>
+   <view extends="lv_obj">
+
+    <style name="style_cont" />
+    <!-- <bind_style name="style_dark" selector="main" subject="subject_dark" ref_value="1"/> -->
+
+    <lv_label bind_text="subject_hour" align="center" x="-116" y="-25"></lv_label>
+    <lv_label bind_text="subject_minute" align="center" x="-34" y="-24"></lv_label>
+
+    <lv_image src="schedule" x="134" y="21"></lv_image>
+
+    <!-- <lv_obj x="70" y="245" >
+        <style name="style_btn" />
+        <style name="style_pressed" selector="pressed" />
+        <bind_style name="style_dark" selector="main" subject="subject_dark" ref_value="1"/>
+        <subject_set_int_event subject="subject_dark" trigger="clicked" value="1" />
+        <lv_label  text="Dark"></lv_label>
+    </lv_obj>
+
+    <lv_obj x="170" y="245" >
+        <style name="style_btn" />
+        <style name="style_pressed" selector="pressed" />
+        <bind_style name="style_dark" selector="main" subject="subject_dark" ref_value="1"/>
+        <subject_set_int_event subject="subject_dark" trigger="clicked" value="0" />
+        <lv_label  text="Light"></lv_label>
+    </lv_obj> -->
+        
+
+   </view>
+</screen>

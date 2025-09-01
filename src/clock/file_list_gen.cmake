@@ -1,0 +1,11 @@
+list(
+  APPEND
+  PROJECT_SOURCES
+  ${CMAKE_CURRENT_LIST_DIR}/screens/main_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/clock_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/ui.c
+  ${CMAKE_CURRENT_LIST_DIR}/clock.c
+  ${CMAKE_CURRENT_LIST_DIR}/fonts/inter_16_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/fonts/inter_32_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/fonts/inter_64_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/images/schedule_data.c)
